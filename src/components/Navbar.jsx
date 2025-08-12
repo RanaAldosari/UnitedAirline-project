@@ -20,9 +20,9 @@ function Navbar() {
         <div className='flex items-center text-sm  sm:text-xs text-[12px] gap-1'>
               <RiGlobalLine className="text-lg" />
             <h2 className='hover:underline text-[12px]'>English - US $ </h2>
-        <i class="fa-solid fa-magnifying-glass"></i>
-        <i class="fa-solid fa-user"></i>
-        <i class="fa-solid fa-cart-shopping"></i>
+        <i className="fa-solid fa-magnifying-glass"></i>
+        <i className="fa-solid fa-user"></i>
+        <i className="fa-solid fa-cart-shopping"></i>
             </div>
     </div>
   </div>
